@@ -1,187 +1,49 @@
-# Vishal J
-
-Full Stack Developer | MCA Student | Sri Aurobindo Infotech
-
-Currently working as a Full Stack Developer with experience in building production-ready web and mobile applications using the MERN Stack and AWS. Passionate about developing scalable applications, clean user interfaces, and efficient backend systems.
-
----
-
-## About
-
-- Full Stack Developer at Sri Aurobindo Infotech
-- MCA Student at Pondicherry University
-- Experience in production web and mobile applications
-- Interested in Cloud Computing, Backend Development, and System Design
-
----
-
-## Experience
-
-### Full Stack Developer
-Sri Aurobindo Infotech
-
-Working on enterprise-level web and mobile applications with responsibilities including:
-
-- Frontend Development
-- Backend API Development
-- MongoDB Database Design
-- AWS Services
-- Authentication & Authorization
-- Performance Optimization
-- Bug Fixing
-- Team Collaboration
-
----
-
-## Featured Projects
-
-### Gyrus NEET Website
-
-Production educational platform for NEET aspirants.
-
-Website:
-https://www.gyrusneet.com/
-
-Technologies
-
-- React.js
-- Node.js
-- Express.js
-- MongoDB
-- AWS
-- HTML
-- CSS
-- JavaScript
-
-Responsibilities
-
-- UI Development
-- Feature Development
-- API Integration
-- Bug Fixing
-- Performance Improvements
-
----
-
-### Gyrus NEET Mobile Application
-
-Google Play
-
-https://play.google.com/store/apps/details?id=com.gyrus.neet
-
-Responsibilities
-
-- Feature Development
-- API Integration
-- UI Improvements
-- Testing
-- Maintenance
-
----
-
-### SASH E-Commerce
-
-Full Stack E-Commerce Platform
-
-Technologies
-
-- React.js
-- Node.js
-- Express.js
-- MongoDB
-
----
-
-### VChat
-
-Real-Time Chat Application
-
-Technologies
-
-- MERN Stack
-- Socket.io
-- MongoDB
-
----
-
-### Nearby Workers
-
-Android Application
-
-Technologies
-
-- Java
-- Firebase
-
----
-
-## Technical Skills
-
-### Languages
-
-- Java
-- JavaScript
-- Python
-- SQL
-
-### Frontend
-
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- Bootstrap
-
-### Backend
-
-- Node.js
-- Express.js
-- REST APIs
-
-### Database
-
-- MongoDB
-- Firebase
-
-### Cloud
-
-- AWS
-
-### Tools
-
-- Git
-- GitHub
-- VS Code
-- Postman
-
----
-
-## GitHub Statistics
+<!-- 🚀 Neon Interactive GitHub Profile README for Vishal Jaganathan -->
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=vishaljaganathan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" />
+  <a href="https://github.com/vishaljaganathan">
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=900&height=100&lines=Hi+there!+I'm+Vishal+Jaganathan;Welcome+to+my+GitHub+Universe!" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=vishaljaganathan&hide_border=true" />
+  <a href="https://github.com/vishaljaganathan">
+    <img src="https://streak-stats.demolab.com?user=vishaljaganathan&theme=radical&hide_border=true&background=0D1117&ring=FFFF00&fire=FFFF00&currStreakNum=FFFF00" alt="GitHub Streak" />
+  </a>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishaljaganathan&layout=compact&hide_border=true" />
+  <a href="https://github.com/vishaljaganathan">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vishaljaganathan&theme=radical" alt="Repos per Language" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vishaljaganathan&theme=radical" alt="Most Commit Language" />
+  </a>
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/vishaljaganathan">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vishaljaganathan&theme=radical" alt="Stats Card" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vishaljaganathan&theme=radical&utcOffset=8" alt="Productive Time" />
+  </a>
+</p>
 
-## Contact
+<p align="center">
+  <!-- GitHub Followers Badge -->
+  <a href="https://github.com/vishaljaganathan?tab=followers">
+    <img src="https://img.shields.io/github/followers/vishaljaganathan?label=Followers&style=for-the-badge&color=00FF00&logo=github" alt="GitHub Followers" />
+  </a>
+  <!-- GitHub Stars Badge -->
+  <a href="https://github.com/vishaljaganathan?tab=repositories">
+    <img src="https://img.shields.io/github/stars/vishaljaganathan?label=Stars&style=for-the-badge&color=FF00FF&logo=github" alt="GitHub Stars" />
+  </a>
 
-LinkedIn
+  <a href="https://github.com/vishaljaganathan">
+    <img src="https://komarev.com/ghpvc/?username=vishaljaganathan&label=Profile+Views&color=006AFF&style=for-the-badge" alt="Profile Views" />
+  </a>
+</p>
 
-https://linkedin.com/in/vishal-jaganathan-92b379251
 
-GitHub
-
-https://github.com/vishaljaganathan
-
-Location
-
-Puducherry, India
+<p align="center">
+  <a href="https://github.com/vishaljaganathan">
+    <img src="https://media.giphy.com/media/xTiTnuhyBF54B852nK/giphy.gif" width="300" alt="Neon Footer" />
+  </a>
+</p>
