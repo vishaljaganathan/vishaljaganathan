@@ -17,11 +17,6 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vishaljaganathan&theme=radical&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies" />
-</div>
-
-<br/>
-<div align="center">
   <a href="https://github.com/vishaljaganathan">
     <img src="https://media.giphy.com/media/xTiTnuhyBF54B852nK/giphy.gif" width="300" alt="Neon Footer" />
   </a>
