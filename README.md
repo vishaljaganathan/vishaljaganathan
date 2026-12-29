@@ -15,6 +15,10 @@
 </div>
 
 <br/>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,fastapi,postgres,mongodb,aws,docker,git,arduino&theme=dark" alt="Tech Stack" />
+</div>
+
 
 <div align="center">
   <a href="https://github.com/vishaljaganathan">
