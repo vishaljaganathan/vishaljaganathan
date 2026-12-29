@@ -20,9 +20,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Pillow
-        run: pip install pillow
-
       - name: Generate Custom SVG Dashboard
         env:
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
