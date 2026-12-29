@@ -6,7 +6,7 @@
   </a>
 </div>
 
-<!-- 📊 Live Badges (No stray underlines) -->
+<!-- 📊 Live Badges -->
 <div align="center">
   <a href="https://github.com/vishaljaganathan?tab=followers"><img src="https://img.shields.io/github/followers/vishaljaganathan?label=Followers&style=for-the-badge&color=00FF00&logo=github&logoColor=white" alt="GitHub Followers" /></a>&nbsp;
   <a href="https://github.com/vishaljaganathan?tab=repositories"><img src="https://img.shields.io/github/stars/vishaljaganathan?label=Stars&style=for-the-badge&color=FF00FF&logo=github&logoColor=white" alt="GitHub Stars" /></a>&nbsp;
@@ -15,29 +15,9 @@
 
 <br/>
 
-<!-- ⚡ Streak Stats (Public repos only) -->
+<!-- 📊 Overall GitHub Stats Dashboard (Includes Public + Private Repos) -->
 <div align="center">
-  <a href="https://github.com/vishaljaganathan"><img src="https://streak-stats.demolab.com?user=vishaljaganathan&theme=radical&hide_border=true&background=0D1117&ring=FFFF00&fire=FFFF00&currStreakNum=FFFF00" alt="GitHub Streak" /></a>
-</div>
-
-<br/>
-
-<!-- 📈 Summary Cards (IST: UTC+5.5) -->
-<div align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vishaljaganathan&theme=radical" alt="Repos per Language" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vishaljaganathan&theme=radical" alt="Most Commit Language" />
-</div>
-
-<div align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vishaljaganathan&theme=radical" alt="Stats Summary Card" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vishaljaganathan&theme=radical&utcOffset=5.5" alt="Productive Time" />
-</div>
-
-<br/>
-
-<!-- 🌊 Contribution Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishaljaganathan&theme=radical&bg_color=0D1117&hide_border=true&area=true" alt="GitHub Activity Graph" />
+  <img src="./github-metrics.svg" alt="Overall GitHub Metrics" />
 </div>
 
 <br/>
