@@ -16,6 +16,15 @@
 
 <br/>
 
+<!-- Tech Stack -->
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,fastapi&theme=dark" alt="Languages & Frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,aws,docker,git,githubactions,arduino&theme=dark" alt="Databases, Cloud & Tools" />
+</div>
+
+<br/>
+
 <div align="center">
   <a href="https://github.com/vishaljaganathan">
     <img src="https://media.giphy.com/media/xTiTnuhyBF54B852nK/giphy.gif" width="300" alt="Neon Footer" />
