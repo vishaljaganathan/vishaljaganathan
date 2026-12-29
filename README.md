@@ -1,28 +1,54 @@
-<!-- 🚀 Neon Interactive GitHub Profile README for Vishal Jaganathan -->
-
 <div align="center">
-  <a href="https://github.com/vishaljaganathan">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=900&height=100&lines=Hi+there!+I'm+Vishal+Jaganathan;Welcome+to+my+GitHub+Universe!" alt="Typing SVG" />
-  </a>
+
+<!-- Header -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=55&lines=Hi%2C+I'm+Vishal+Jaganathan;Full-Stack+%26+AI+Developer;Building+Web%2C+Mobile+%26+Embedded+Systems" alt="Vishal Jaganathan" />
+
+<!-- Live Profile Badges -->
+<p>
+  <a href="https://github.com/vishaljaganathan?tab=followers"><img src="https://img.shields.io/github/followers/vishaljaganathan?label=Followers&style=flat-square&color=1f6feb&labelColor=0d1117&logo=github" alt="Followers" /></a>&nbsp;
+  <a href="https://github.com/vishaljaganathan?tab=repositories"><img src="https://img.shields.io/github/stars/vishaljaganathan?label=Stars&style=flat-square&color=8957e5&labelColor=0d1117&logo=github" alt="Stars" /></a>&nbsp;
+  <a href="https://github.com/vishaljaganathan"><img src="https://komarev.com/ghpvc/?username=vishaljaganathan&label=Views&color=238636&labelColor=0d1117&style=flat-square" alt="Profile Views" /></a>
+</p>
+
 </div>
 
-<!-- 📊 Live Badges -->
+---
+
+### 👨‍💻 About Me
+- 🎓 Pursuing **MCA** at **Pondicherry University**
+- 💼 Full-Stack Developer working with **MERN**, **Next.js**, **TypeScript**, and **AWS**
+- 🤖 Exploring **Python**, **FastAPI**, **LLMs**, **RAG**, and **Model Context Protocol (MCP)**
+- ⚡ Building **DIY electronics & robotics** prototypes with **ESP32** and **Arduino**
+
+---
+
+### 🚀 Featured Projects
+- **Gyrus NEET** — Sole developer for the Android app (Google Play Store) & web platform with MongoDB, Razorpay integration, and AWS (EC2, S3, Elastic IP).
+- **CompleteAccountant** — Double-entry financial accounting web app (`completeaccountant.vercel.app`) built with Next.js, TypeScript, Prisma ORM, and PostgreSQL.
+- **AI Release Management Assistant (PoC)** — Uses Python, ChromaDB, RAG, and MCP to inspect Azure DevOps work items and pull requests.
+
+---
+
+### 🛠️ Tech Stack
+
 <div align="center">
-  <a href="https://github.com/vishaljaganathan?tab=followers"><img src="https://img.shields.io/github/followers/vishaljaganathan?label=Followers&style=for-the-badge&color=00FF00&logo=github&logoColor=white" alt="GitHub Followers" /></a>&nbsp;
-  <a href="https://github.com/vishaljaganathan?tab=repositories"><img src="https://img.shields.io/github/stars/vishaljaganathan?label=Stars&style=for-the-badge&color=FF00FF&logo=github&logoColor=white" alt="GitHub Stars" /></a>&nbsp;
-  <a href="https://github.com/vishaljaganathan"><img src="https://komarev.com/ghpvc/?username=vishaljaganathan&label=Profile+Views&color=006AFF&style=for-the-badge" alt="Profile Views" /></a>
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,fastapi&theme=dark" alt="Languages & Frameworks" />
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,aws,docker,git,githubactions,arduino&theme=dark" alt="Databases, Cloud & Tools" />
+
+</div>
+
+---
+
+### 📊 Overall GitHub Dashboard (Public + Private Repos)
+
+<div align="center">
+  <img src="./github-metrics.svg" width="100%" alt="Vishal Jaganathan GitHub Metrics Dashboard" />
 </div>
 
 <br/>
 
-<!-- 📊 Overall GitHub Stats Dashboard (Includes Public + Private Repos) -->
 <div align="center">
-  <img src="./github-metrics.svg" alt="Overall GitHub Metrics" />
-</div>
-
-<br/>
-
-<!-- 🏆 Neon Footer -->
-<div align="center">
-  <img src="https://media.giphy.com/media/xTiTnuhyBF54B852nK/giphy.gif" width="300" alt="Neon Footer" />
+  <sub>Auto-updated every 6 hours via GitHub Actions • IST (UTC+5:30)</sub>
 </div>
